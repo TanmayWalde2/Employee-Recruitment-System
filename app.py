@@ -1,16 +1,20 @@
 """Employee Recruitment System - Flask backend + MySQL (REST API + static frontend)."""
 import datetime, decimal, sys
+import os
 import mysql.connector
+from dotenv import load_dotenv
+
+load_dotenv()
 from flask import Flask, jsonify, request, g
 from werkzeug.exceptions import HTTPException
 
 # ====== EDIT THESE TO MATCH YOUR MYSQL ======
 DB_CONFIG = dict(
-    host="localhost",
-    port=3306,
-    user="root",
-    password="your_password_here",   # <- your MySQL Workbench / root password
-    database="recruitment_db",
+    host=os.getenv("DB_HOST"),
+    port=int(os.getenv("DB_PORT", 3306)),
+    user=os.getenv("DB_USER"),
+    password=os.getenv("DB_PASSWORD"),
+    database=os.getenv("DB_NAME"),
 )
 # ============================================
 
