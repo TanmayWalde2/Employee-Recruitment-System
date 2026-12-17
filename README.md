@@ -1,3 +1,4 @@
+
 # Employee Recruitment System
 
 A DBMS college project built using HTML, CSS, JavaScript, Python Flask, and MySQL.
@@ -75,3 +76,4 @@ The project includes the following tables:
 - selection
 
 It also includes database views and triggers for recruitment-related operations.
+
